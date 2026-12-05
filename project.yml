@@ -1,0 +1,22 @@
+
+name: MiniBrowser
+
+options:
+  bundleIdPrefix: com.fed
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  MiniBrowser:
+    type: application
+    platform: iOS
+    sources:
+      - MiniBrowser
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fed.minibrowser
+        PRODUCT_NAME: MiniBrowser
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
